@@ -1,0 +1,20 @@
+<template>
+    <div class="slds-m-around_small">
+        <lightning-card title="Looping in LWC" icon-name="custom:custom63">
+            <template for:each={contacts} for:item="items">
+                <p key={items.Id} class="slds-m-around_medium">
+                    Name: {items.Name}, Email: {items.Email}, Phone: {items.Phone}
+                </p>
+            </template>
+        </lightning-card>
+        <lightning-card title="Looping in LWC with Index" icon-name="custom:custom63">
+            <template iterator:it={contacts}>
+                <li key={it.value.Id} class="slds-m-around_medium">
+                    <div if:true={it.first} class="list-first"></div>
+                        {it.value.Name} &nbsp; {it.value.Email}
+                    <div if:true={it.last} class="list-last"></div>
+                </li>
+            </template>
+        </lightning-card>
+    </div>
+</template>

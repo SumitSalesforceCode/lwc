@@ -1,0 +1,21 @@
+<template>
+    <div>
+         <lightning-input onchange={handleTomChange} type="checkbox" label="Show Tom" name="show tom"></lightning-input>
+            <lightning-input onchange={handleJerryChange} type="checkbox" label="Show Jerry" name="show jerry"></lightning-input>
+        <template if:true={isTom}>
+            
+            <img src="https://www.shutterstock.com/shutterstock/photos/1365920306/display_1500/stock-photo--d-rendering-of-a-cute-smiling-cartoon-mouse-holding-a-small-piece-of-cheese-while-sitting-on-a-big-1365920306.jpg" alt="Tom"
+                width="200" height="200" />
+        </template>
+        <template if:false={isTom}>
+            <img src="https://www.cartoon-clipart.co/amp/images/september122.gif" alt="Jerry" width="200" height="200" />
+        </template>
+    </div>
+    <div>
+        <lightning-button variant="brand" label="Show Tom" title="Primary action" onclick={handleTom}
+            class="slds-m-left_x-small"></lightning-button>
+        <lightning-button variant="brand" label="Show Jerry" title="Primary action" onclick={handleJerry}
+            class="slds-m-left_x-small"></lightning-button>
+    </div>
+
+</template>

@@ -1,0 +1,38 @@
+<template>
+    <div class="slds-m-around_medium">
+        <lightning-card title="Decorator in LWC" icon-name="custom:custom14">
+            <div class="slds-p-around_large">
+                <div if:true={user}>
+                    <p class="slds-text-heading_medium" if:true={user.Name}>
+                        User Name: {user.Name}</p>
+                    <p class="slds-text-heading_medium" if:true={user.age}>
+                        User Age: {user.age}</p>
+                    <div if:true={user.address}>
+                        <p class="slds-text-heading_medium">
+                            User Street: {user.address.street},<br/>
+                            User City: {user.address.city},<br/>
+                            User Email : {user.address.email},<br/>
+                            User Phone : {user.address.phone},<br/>
+                        </p>
+                    </div>
+                    <div if:true={user.country}>
+                        <p class="slds-text-heading_medium">
+                            User Country: {user.country.name}</p>
+                    </div>
+                    <div if:true={user.state}>
+                        <p class="slds-text-heading_medium">
+                            User State: {user.state.name},
+                            User State Code: {user.state.statecode}
+                        </p>
+                    </div>
+                    <div if:true={user.city}>
+                        <p class="slds-text-heading_medium">
+                            User City: {user.city.name}
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </lightning-card>
+    </div>
+</template>

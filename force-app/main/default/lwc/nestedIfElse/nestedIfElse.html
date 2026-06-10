@@ -1,0 +1,29 @@
+<template>
+    <lightning-card title="Nested If Else" icon-name="custom:custom63">
+        <lightning-input type="number" label="Enter Marks" onchange={handleMarksChange}></lightning-input>
+        <div class="slds-m-around-medium">
+            <p lwc:if={gradeA}>
+                Grade A: Excellent
+            </p>
+            <p lwc:elseif={gradeB}>
+                Grade B: Good
+            </p>
+            <p lwc:elseif={gradeC}>
+                Grade C: Average
+            </p>
+            <p lwc:elseif={gradeD}>
+                Grade D: Below Average
+            </p>
+            <p lwc:else>
+                Grade F: Fail
+            </p>
+        </div>
+        <div class="slds-m-around-medium">
+            name : {person.name}<br />
+            age : {person.age}<br />
+            city : {person.city}<br />
+            email : {person.email} <br />
+            title : {person.title} <br />
+        </div>
+    </lightning-card>
+</template>

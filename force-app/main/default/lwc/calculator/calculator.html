@@ -1,0 +1,32 @@
+<template>
+    <div class="slds-m-around_medium">
+    <lightning-card title="Calculator" icon-name="custom:custom34">
+        <div if:true={result} class="slds-p-around_medium">
+            <p class="slds-text-heading_medium slds-m-top_medium">
+                The Result is: {result}
+            </p>
+        </div>
+            <lightning-input type="number1" label="First Number" placeholder="Enter first number"
+             value={firstNumber} onchange={handleFirstNumberChange}></lightning-input>
+            <lightning-input type="number2" placeholder="Enter second number"
+            label="Second Number" value={secondNumber} onchange={handleSecondNumberChange}>
+            </lightning-input><br/>
+            <lightning-button label="Add" onclick={handleAdd} class="slds-m-right_small"></lightning-button> &nbsp;
+            <lightning-button label="Subtract" onclick={handleSubtract} class="slds-m-right_small"></lightning-button> &nbsp;
+            <lightning-button label="Multiply" onclick={handleMultiply} class="slds-m-right_small"></lightning-button> &nbsp;
+            <lightning-button label="Divide" onclick={handleDivide}></lightning-button> &nbsp;
+            
+        </lightning-card>
+        <!-- <lightning-card class="slds-m-around_medium">
+        <div class="slds-p-horizontal_medium slds-p-vertical_small">
+            <lightning-button label="Add" onclick={handleAdd} class="slds-m-right_small"></lightning-button>
+            <lightning-button label="Subtract" onclick={handleSubtract} class="slds-m-right_small"></lightning-button>
+            <lightning-button label="Multiply" onclick={handleMultiply} class="slds-m-right_small"></lightning-button>
+            <lightning-button label="Divide" onclick={handleDivide}></lightning-button>
+        </div>
+        <div class="slds-p-horizontal_medium slds-p-vertical_small">
+            <p class="slds-text-heading_medium">Result: {result}</p>
+        </div>
+    </lightning-card> -->
+    </div>
+</template>
