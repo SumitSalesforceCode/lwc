@@ -1,3 +1,23 @@
 <template>
-    
+    <div class="slds-m-around_medium">
+        <lightning-card title="Getter in LWC" icon-name="custom:custom14">
+            <div class="slds-p-around_large">
+                Full Name: {fullName}
+            </div>
+            <div class="slds-p-around_large">
+                <lightning-input type="number" name="marks" variant="standard" label="Enter your marks" onchange={handleMarksChange}></lightning-input>
+            </div>
+            <div class="slds-p-around_large">
+              <p lwc:if={gradeA}>
+                You got A grade
+              </p>
+              <p lwc:elseif={gradeB}>
+                You got B grade
+              </p>
+              <p lwc:else>
+                You got C grade
+              </p>
+            </div>
+        </lightning-card>
+    </div>
 </template>
