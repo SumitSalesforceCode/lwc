@@ -1,5 +1,23 @@
 <template>
-    <lightning-card >
-
+    <lightning-card class="slds-p-around_medium" 
+    title="Product Calculator" icon-name="custom:custom88">
+    <lightning-button  slot="actions"
+      variant="neutral"
+      label="Quantity" 
+      onclick={handleClick} 
+    ></lightning-button>
+        <div class="slds-p-around_small">
+            <div class="Details of Pricing">
+                Price : {price}<br />
+                Quantity : {quantity} <br />
+            </div>
+            <div class="Details of total">
+                Sub Total : {subTotal} <br />
+                Tax Rate : {taxRate} <br />
+                Total : {total}<br />
+                Formatted Total : {fromatTotal}
+            </div>
+        </div>
+        <div slot="footer">Product Calculator</div>
     </lightning-card>
 </template>

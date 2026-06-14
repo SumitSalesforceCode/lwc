@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="Advance Calce" icon-name="utility:constant">
+        <div class="calculator">
+            <lightning-input type="text" label="Expression" value={expression} onchange={handleInputChange}
+                class="input-box"></lightning-input>
+            <div class="result">
+                <strong>{result}</strong>
+            </div>
+            <div class="button">
+                <template for:each={buttons} for:item="btn">
+                    <lightning-button key={btn.label} label={btn.label} variant="base" class="calc-btn"
+                        onclick={handleButtonsClick}></lightning-button>
+                </template>
+                <div class="actions">
+                    <lightning-button variant="brand" label="Clear" onclick={handleClear}
+                        class="slds-p-around_small"></lightning-button>
+                    <lightning-button variant="destructive" label="BackSpace"
+                        onclick={handleBackSpace}></lightning-button>
+                </div>
+            </div>
+        </div>
+
+    </lightning-card>
+</template>
