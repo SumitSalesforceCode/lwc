@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="Lead Management Dashboard">
+        <div class="slds-m-around_medium">
+            <lightning-button
+                label="Refresh"
+                onclick={handleRefresh}>
+            </lightning-button>
+        </div>
+        <lightning-datatable
+            key-field="Id"
+            data={leads}
+            columns={columns}>
+        </lightning-datatable>
+    </lightning-card>
+</template>
